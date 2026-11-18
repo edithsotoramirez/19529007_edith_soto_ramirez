@@ -1,0 +1,3 @@
+EVIDENCIAS/*.log -text
+EVIDENCIAS/*.json -text
+EVIDENCIAS/*.sha256 -text

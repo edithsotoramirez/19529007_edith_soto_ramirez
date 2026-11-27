@@ -1,0 +1,10 @@
+2026-11-10 00:50:53.920 CST [26900] user=postgres db=comercial app=psql client=::1 LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2026-11-10 00:50:53.921 CST [26900] user=postgres db=comercial app=psql client=::1 LOG:  desconexiÃ³n: duraciÃ³n de sesiÃ³n: 24:55:08.036 usuario=postgres base=comercial host=::1 port=64010
+2026-11-10 00:51:17.064 CST [23872] LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2026-11-25 00:30:31.999 CST [33192] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=62539
+2026-11-25 00:30:36.261 CST [25776] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=62540
+[REDACTED: CREDENCIALES]
+[REDACTED: CREDENCIALES]
+

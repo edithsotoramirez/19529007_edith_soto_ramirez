@@ -1,0 +1,12 @@
+ordinal_position,column_name,data_type,character_maximum_length,is_nullable,column_default,comentario
+1,id,bigint,,NO,nextval('clientes_id_seq'::regclass),Identificador interno del cliente. Generado por el sistema.
+2,nombre,character varying,100,YES,,Nombre completo. Dato personal identificador directo.
+3,correo,character varying,150,YES,,Correo de contacto. Dato personal. Uso: notificaciones al cliente.
+4,telefono,character varying,20,YES,,Numero telefonico de contacto. Dato personal. Uso: comunicacion con el cliente.
+5,rfc,character varying,13,YES,,RFC del cliente. Dato personal. Uso: facturacion. Cambios auditados en auditoria.cambios_clientes.
+6,edad,integer,,YES,,Edad en a¤os cumplidos. Dato personal. Uso: analitica agregada.
+7,ciudad,character varying,100,YES,,Ciudad de residencia del cliente. Uso: analisis geografico.
+8,codigo_postal,character varying,10,YES,,Codigo postal del domicilio del cliente. Uso: ubicacion geografica.
+9,fecha_alta,date,,YES,CURRENT_DATE,Fecha de registro del cliente en el sistema.
+10,segmento,character varying,30,YES,,Clasificacion comercial del cliente. Uso: segmentacion comercial.
+11,canal_alta,character varying,20,YES,,Canal por el que se registr¢ el cliente. Cambio CAM-2026-014.

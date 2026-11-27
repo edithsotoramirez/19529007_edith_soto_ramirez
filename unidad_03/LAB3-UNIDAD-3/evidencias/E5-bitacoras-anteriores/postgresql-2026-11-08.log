@@ -1,0 +1,88 @@
+2026-11-08 22:22:06.242 CST [22804] LOG:  el sistema de bases de datos fue apagado en 2026-11-08 22:22:05 CST
+2026-11-08 22:24:42.018 CST [20716] ERROR:  error de sintaxis en o cerca de Â«DÂ» en carÃ¡cter 1
+2026-11-08 22:24:42.018 CST [20716] SENTENCIA:  D
+[REDACTED: CREDENCIALES]
+2026-11-08 22:24:53.792 CST [3992] ERROR:  la base de datos Â«comercialÂ» ya existe
+2026-11-08 22:24:53.792 CST [3992] SENTENCIA:  CREATE DATABASE comercial;
+2026-11-08 22:27:06.236 CST [23388] LOG:  empezando checkpoint: time
+2026-11-08 22:28:54.995 CST [23388] LOG:  checkpoint completo: escritos 975 búfers (6.0%); 1 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=107.556 s, sync=1.082 s, total=108.761 s; archivos sincronizados=302, más largo=0.008 s, promedio=0.004 s; distancia=4545 kB, estimación=4545 kB; lsn=0/1EFFEA0, lsn de redo=0/1EFF140
+2026-11-08 22:30:00.985 CST [948] ERROR:  error de sintaxis en o cerca de Â«sqlÂ» en carÃ¡cter 1
+2026-11-08 22:30:00.985 CST [948] SENTENCIA:  sql
+	SELECT pg_reload_conf();
+2026-11-08 23:07:06.917 CST [23388] LOG:  empezando checkpoint: time
+2026-11-08 23:07:14.113 CST [23388] LOG:  checkpoint completo: escritos 64 búfers (0.4%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=6.981 s, sync=0.182 s, total=7.197 s; archivos sincronizados=48, más largo=0.007 s, promedio=0.004 s; distancia=163 kB, estimación=4107 kB; lsn=0/1F27F40, lsn de redo=0/1F27EE8
+2026-11-08 23:09:08.077 CST [948] ERROR:  error de sintaxis en o cerca de Â«SELECTÂ» en carÃ¡cter 43
+2026-11-08 23:09:08.077 CST [948] SENTENCIA:  SELECT rolname, rolcanlogin
+	FROM pg_roles
+	SELECT rolname, rolcanlogin
+	FROM pg_roles
+	WHERE rolname IN ('app_ventas', 'soporte_ana');
+2026-11-08 23:12:06.119 CST [23388] LOG:  empezando checkpoint: time
+2026-11-08 23:12:06.255 CST [23388] LOG:  checkpoint completo: escritos 2 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.104 s, sync=0.007 s, total=0.137 s; archivos sincronizados=2, más largo=0.005 s, promedio=0.004 s; distancia=4 kB, estimación=3697 kB; lsn=0/1F29020, lsn de redo=0/1F28FC8
+2026-11-08 23:30:30.560 CST [948] ERROR:  secuencia de bytes no vÃ¡lida para codificaciÃ³n Â«UTF8Â»: 0xfa
+2026-11-08 23:30:30.560 CST [948] SENTENCIA:  SELECT pg_read_file(
+	    pg_current_logfile(),
+	    0,
+	    2000
+	);
+2026-11-08 23:30:40.388 CST [948] ERROR:  secuencia de bytes no vÃ¡lida para codificaciÃ³n Â«UTF8Â»: 0xfa
+2026-11-08 23:30:40.388 CST [948] SENTENCIA:  SELECT pg_read_file(
+	    pg_current_logfile(),
+	    0,
+	    2000
+	);
+2026-11-08 23:30:57.401 CST [948] ERROR:  secuencia de bytes no vÃ¡lida para codificaciÃ³n Â«UTF8Â»: 0xfa
+2026-11-08 23:30:57.401 CST [948] SENTENCIA:  SELECT pg_read_file(
+	    pg_current_logfile(),
+	    0,
+	    2000
+	);
+2026-11-08 23:33:55.577 CST [948] ERROR:  error de sintaxis en o cerca de Â«>Â» en carÃ¡cter 1
+2026-11-08 23:33:55.577 CST [948] SENTENCIA:  >SELECT
+	    pg_current_logfile() AS archivo,
+	    octet_length(
+	        pg_read_binary_file(pg_current_logfile(), 0, 2000)
+	    ) AS bytes_leidos;
+2026-11-08 23:37:06.299 CST [23388] LOG:  empezando checkpoint: time
+2026-11-08 23:37:08.950 CST [23388] LOG:  checkpoint completo: escritos 24 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=2.537 s, sync=0.083 s, total=2.652 s; archivos sincronizados=20, más largo=0.006 s, promedio=0.005 s; distancia=94 kB, estimación=3337 kB; lsn=0/1F409E8, lsn de redo=0/1F40990
+2026-11-08 23:47:06.112 CST [23388] user= db= app= client= LOG:  empezando checkpoint: time
+2026-11-08 23:47:06.282 CST [23388] user= db= app= client= LOG:  checkpoint completo: escritos 2 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.119 s, sync=0.009 s, total=0.171 s; archivos sincronizados=2, más largo=0.006 s, promedio=0.005 s; distancia=1 kB, estimación=3003 kB; lsn=0/1F40E78, lsn de redo=0/1F40E20
+2026-11-08 23:48:20.669 CST [948] user=postgres db=comercial app=psql client=::1 LOG:  sentencia: ALTER SYSTEM SET log_connections = on;
+2026-11-08 23:48:20.717 CST [948] user=postgres db=comercial app=psql client=::1 LOG:  sentencia: ALTER SYSTEM SET log_disconnections = on;
+2026-11-08 23:51:44.096 CST [25564] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=60512
+2026-11-08 23:51:52.254 CST [5684] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=60513
+[REDACTED: CREDENCIALES]
+[REDACTED: CREDENCIALES]
+2026-11-08 23:53:26.422 CST [26784] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=49609
+2026-11-08 23:53:26.531 CST [16008] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=49610
+2026-11-08 23:53:41.316 CST [26144] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=64721
+2026-11-08 23:53:44.547 CST [17656] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=64722
+[REDACTED: CREDENCIALES]
+[REDACTED: CREDENCIALES]
+2026-11-08 23:54:02.710 CST [10816] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=64724
+2026-11-08 23:54:25.340 CST [7032] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=64725
+[REDACTED: CREDENCIALES]
+[REDACTED: CREDENCIALES]
+2026-11-08 23:54:46.694 CST [17632] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=53758
+2026-11-08 23:54:57.621 CST [10800] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=53759
+[REDACTED: CREDENCIALES]
+2026-11-08 23:54:57.637 CST [10800] user=postgres db=postgres app=[desconocido] client=::1 LOG:  conexión autorizada: usuario=postgres base_de_datos=postgres nombre_de_aplicación=psql
+2026-11-08 23:55:45.898 CST [26900] user=[desconocido] db=[desconocido] app=[desconocido] client=::1 LOG:  conexión recibida: host=::1 port=64010
+[REDACTED: CREDENCIALES]
+2026-11-08 23:55:45.911 CST [26900] user=postgres db=comercial app=[desconocido] client=::1 LOG:  conexión autorizada: usuario=postgres base_de_datos=comercial nombre_de_aplicación=psql
+2026-11-08 23:55:45.918 CST [10800] user=postgres db=postgres app=psql client=::1 LOG:  desconexiÃ³n: duraciÃ³n de sesiÃ³n: 0:00:48.309 usuario=postgres base=postgres host=::1 port=53759
+2026-11-08 23:57:31.104 CST [26900] user=postgres db=comercial app=psql client=::1 LOG:  sentencia: REVOKE UPDATE ON clientes FROM soporte_ana;
+2026-11-08 23:57:31.111 CST [26900] user=postgres db=comercial app=psql client=::1 LOG:  sentencia: GRANT UPDATE ON clientes TO app_ventas;
+2026-11-08 23:57:31.122 CST [26900] user=postgres db=comercial app=psql client=::1 LOG:  sentencia: ALTER TABLE clientes
+	ADD COLUMN IF NOT EXISTS segmento VARCHAR(30);
+2026-11-08 23:57:31.141 CST [26900] user=postgres db=comercial app=psql client=::1 LOG:  sentencia: CREATE ROLE rol_temporal_lab NOLOGIN;
+2026-11-08 23:57:33.618 CST [26900] user=postgres db=comercial app=psql client=::1 LOG:  sentencia: DROP ROLE rol_temporal_lab;
+2026-11-08 23:58:10.075 CST [26900] user=postgres db=comercial app=psql client=::1 ERROR:  error de sintaxis en o cerca de Â«SELECTÂ» en carÃ¡cter 93
+2026-11-08 23:58:10.075 CST [26900] user=postgres db=comercial app=psql client=::1 SENTENCIA:  SELECT column_name, data_type
+	FROM information_schema.columns
+	WHERE table_name = 'clientes'
+	SELECT column_name, data_type
+	FROM information_schema.columns
+	WHERE table_name = 'clientes'
+	ORDER BY ordinal_position;
+

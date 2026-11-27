@@ -1,0 +1,11 @@
+ id_evento |            momento            | usuario_sesion | aplicacion | operacion | id_cliente 
+-----------+-------------------------------+----------------+------------+-----------+------------
+         7 | 2026-11-26 22:20:01.23995-06  | postgres       | psql       | INSERT    |          8
+         6 | 2026-11-26 22:20:01.23995-06  | postgres       | psql       | INSERT    |          7
+         5 | 2026-11-09 22:58:32.260306-06 | app_ventas     | psql       | UPDATE    |          3
+         4 | 2026-11-09 22:55:19.269928-06 | app_ventas     | psql       | UPDATE    |          3
+         3 | 2026-11-09 00:36:09.795924-06 | postgres       | psql       | DELETE    |          6
+         2 | 2026-11-09 00:34:49.196089-06 | postgres       | psql       | INSERT    |          6
+         1 | 2026-11-09 00:19:38.241029-06 | postgres       | psql       | UPDATE    |          3
+(7 filas)
+

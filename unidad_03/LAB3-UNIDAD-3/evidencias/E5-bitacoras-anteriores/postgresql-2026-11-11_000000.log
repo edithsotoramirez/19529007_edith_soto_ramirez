@@ -1,0 +1,4 @@
+2026-11-25 00:38:38.768 CST [23388] user= db= app= client= LOG:  apagando
+2026-11-25 00:38:38.780 CST [23388] user= db= app= client= LOG:  empezando checkpoint: shutdown immediate
+2026-11-25 00:38:38.988 CST [23388] user= db= app= client= LOG:  checkpoint completo: escritos 3 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.007 s, sync=0.118 s, total=0.219 s; archivos sincronizados=3, más largo=0.074 s, promedio=0.040 s; distancia=0 kB, estimación=780 kB; lsn=0/1FA9F68, lsn de redo=0/1FA9F68
+

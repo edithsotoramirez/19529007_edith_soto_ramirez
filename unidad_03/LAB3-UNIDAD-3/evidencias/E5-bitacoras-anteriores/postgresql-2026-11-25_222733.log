@@ -1,0 +1,4 @@
+2026-11-25 22:27:34.060 CST [8364] user= db= app= client= LOG:  el sistema de bases de datos fue apagado en 2026-11-25 00:43:37 CST
+2026-11-25 22:32:34.143 CST [8348] user= db= app= client= LOG:  empezando checkpoint: time
+2026-11-25 22:32:34.190 CST [8348] user= db= app= client= LOG:  checkpoint completo: escritos 3 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.007 s, sync=0.009 s, total=0.063 s; archivos sincronizados=2, más largo=0.005 s, promedio=0.005 s; distancia=0 kB, estimación=0 kB; lsn=0/1FAA260, lsn de redo=0/1FAA208
+

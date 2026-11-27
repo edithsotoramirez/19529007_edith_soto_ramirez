@@ -1,0 +1,125 @@
+2026-11-26 21:57:25.175 CST [19376] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=50689
+2026-11-26 21:57:25.229 CST [19376] user=postgres db=postgres app=[desconocido] client=127.0.0.1 LOG:  conexión autenticada: usuario=«postgres» método=trust (C:/Program Files/PostgreSQL/17/data/pg_hba.conf:115)
+2026-11-26 21:57:25.230 CST [19376] user=postgres db=postgres app=[desconocido] client=127.0.0.1 LOG:  conexión autorizada: usuario=postgres base_de_datos=postgres nombre_de_aplicación=psql
+[REDACTED: INFORMACION DE CREDENCIALES]
+2026-11-26 21:58:04.434 CST [8348] user= db= app= client= LOG:  empezando checkpoint: time
+2026-11-26 21:58:04.626 CST [8348] user= db= app= client= LOG:  checkpoint completo: escritos 2 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.121 s, sync=0.007 s, total=0.232 s; archivos sincronizados=2, más largo=0.004 s, promedio=0.004 s; distancia=4 kB, estimación=4 kB; lsn=0/1FAB4A0, lsn de redo=0/1FAB448
+2026-11-26 22:10:21.105 CST [6780] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=53048
+2026-11-26 22:10:26.022 CST [19492] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=53050
+[REDACTED: INFORMACION DE CREDENCIALES]
+2026-11-26 22:10:26.042 CST [19492] user=postgres db=comercial app=[desconocido] client=127.0.0.1 LOG:  conexión autorizada: usuario=postgres base_de_datos=comercial nombre_de_aplicación=psql
+2026-11-26 22:15:45.754 CST [19376] user=postgres db=postgres app=psql client=127.0.0.1 LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2026-11-26 22:15:45.754 CST [19376] user=postgres db=postgres app=psql client=127.0.0.1 LOG:  desconexiÃ³n: duraciÃ³n de sesiÃ³n: 0:18:20.674 usuario=postgres base=postgres host=127.0.0.1 port=50689
+2026-11-26 22:15:48.809 CST [19492] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  no se pudo recibir datos del cliente: An existing connection was forcibly closed by the remote host.
+	
+2026-11-26 22:15:48.810 CST [19492] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  desconexiÃ³n: duraciÃ³n de sesiÃ³n: 0:05:22.804 usuario=postgres base=comercial host=127.0.0.1 port=53050
+2026-11-26 22:17:05.062 CST [5200] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=56618
+2026-11-26 22:17:08.467 CST [24444] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=56619
+[REDACTED: INFORMACION DE CREDENCIALES]
+2026-11-26 22:17:08.488 CST [24444] user=postgres db=comercial app=[desconocido] client=127.0.0.1 LOG:  conexión autorizada: usuario=postgres base_de_datos=comercial nombre_de_aplicación=psql
+2026-11-26 22:20:01.277 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: INSERT INTO clientes 
+	(nombre, correo, telefono, rfc, edad, ciudad, codigo_postal)
+	VALUES
+	('Ana Lopez', 'ANA.LOPEZ@example.test', '6671234567',
+	'LOAA850315AB', 41, 'Culiacan', '80000'),
+	('Jorge DÂ¡az', 'sin-correo', '667',
+	NULL, -3, 'CuliacÂ n', '8000');
+2026-11-26 22:23:04.669 CST [8348] user= db= app= client= LOG:  empezando checkpoint: time
+2026-11-26 22:23:05.480 CST [8348] user= db= app= client= LOG:  checkpoint completo: escritos 8 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.767 s, sync=0.021 s, total=0.811 s; archivos sincronizados=8, más largo=0.004 s, promedio=0.003 s; distancia=5 kB, estimación=5 kB; lsn=0/1FACC78, lsn de redo=0/1FACC20
+2026-11-26 22:25:04.373 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 ERROR:  error de sintaxis en o cerca de Â«SELECTÂ» en carÃ¡cter 39
+2026-11-26 22:25:04.373 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 SENTENCIA:  SELECT id, nombre, edad
+	FROM clientes
+	SELECT id, nombre, edad
+	FROM clientes
+	WHERE edad IS NOT NULL AND (edad < 18 OR edad > 120);
+2026-11-26 22:32:00.623 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: COMMENT ON TABLE clientes IS
+	'Clientes de Comercializadora Norte. Propietario: Gerencia Comercial. Custodio: DBA. Clasificacion: confidencial (contiene datos personales).';
+2026-11-26 22:32:00.666 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: COMMENT ON COLUMN clientes.id IS
+	'Identificador interno del cliente. Generado por el sistema.';
+2026-11-26 22:32:00.672 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: COMMENT ON COLUMN clientes.nombre IS
+	'Nombre completo. Dato personal identificador directo.';
+2026-11-26 22:32:00.676 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: COMMENT ON COLUMN clientes.correo IS
+	'Correo de contacto. Dato personal. Uso: notificaciones al cliente.';
+2026-11-26 22:32:00.678 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: COMMENT ON COLUMN clientes.rfc IS
+	'RFC del cliente. Dato personal. Uso: facturacion. Cambios auditados en auditoria.cambios_clientes.';
+2026-11-26 22:32:00.681 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: COMMENT ON COLUMN clientes.edad IS
+	'Edad en aÂ¤os cumplidos. Dato personal. Uso: analitica agregada.';
+2026-11-26 22:32:00.683 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: COMMENT ON COLUMN clientes.telefono IS
+	'Numero telefonico de contacto. Dato personal. Uso: comunicacion con el cliente.';
+2026-11-26 22:32:00.686 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: COMMENT ON COLUMN clientes.ciudad IS
+	'Ciudad de residencia del cliente. Uso: analisis geografico.';
+2026-11-26 22:32:00.688 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: COMMENT ON COLUMN clientes.codigo_postal IS
+	'Codigo postal del domicilio del cliente. Uso: ubicacion geografica.';
+2026-11-26 22:32:00.692 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: COMMENT ON COLUMN clientes.fecha_alta IS
+	'Fecha de registro del cliente en el sistema.';
+2026-11-26 22:32:01.705 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: COMMENT ON COLUMN clientes.segmento IS
+	'Clasificacion comercial del cliente. Uso: segmentacion comercial.';
+2026-11-26 22:33:04.512 CST [8348] user= db= app= client= LOG:  empezando checkpoint: time
+2026-11-26 22:33:05.043 CST [8348] user= db= app= client= LOG:  checkpoint completo: escritos 5 búfers (0.0%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.446 s, sync=0.024 s, total=0.533 s; archivos sincronizados=5, más largo=0.007 s, promedio=0.005 s; distancia=12 kB, estimación=12 kB; lsn=0/1FAFFC0, lsn de redo=0/1FAFF68
+2026-11-26 22:39:13.526 CST [6732] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=62254
+2026-11-26 22:39:17.306 CST [800] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=62255
+[REDACTED: INFORMACION DE CREDENCIALES]
+2026-11-26 22:39:17.323 CST [800] user=postgres db=comercial app=[desconocido] client=127.0.0.1 LOG:  conexión autorizada: usuario=postgres base_de_datos=comercial nombre_de_aplicación=psql
+2026-11-26 22:39:17.360 CST [800] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  desconexiÃ³n: duraciÃ³n de sesiÃ³n: 0:00:00.065 usuario=postgres base=comercial host=127.0.0.1 port=62255
+2026-11-26 22:53:04.076 CST [8348] user= db= app= client= LOG:  empezando checkpoint: time
+2026-11-26 22:53:11.714 CST [8348] user= db= app= client= LOG:  checkpoint completo: escritos 69 búfers (0.4%); 0 archivos WAL añadidos, 0 eliminados, 1 reciclados; write=7.495 s, sync=0.076 s, total=7.639 s; archivos sincronizados=17, más largo=0.024 s, promedio=0.005 s; distancia=477 kB, estimación=477 kB; lsn=0/2027438, lsn de redo=0/20273E0
+2026-11-26 23:07:07.147 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: CREATE SCHEMA gobierno;
+2026-11-26 23:07:08.301 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: REVOKE ALL ON SCHEMA gobierno FROM PUBLIC;
+2026-11-26 23:07:41.244 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: CREATE TABLE gobierno.solicitudes_cambio (
+	    folio TEXT PRIMARY KEY,
+	    descripcion TEXT NOT NULL,
+	    solicitado_por TEXT NOT NULL,
+	    aprobado_por TEXT,
+	    ambiente TEXT NOT NULL CHECK (
+	        ambiente IN ('desarrollo', 'pruebas', 'produccion')
+	    ),
+	    fecha_aprobacion TIMESTAMPTZ,
+	    ventana_inicio TIMESTAMPTZ,
+	    ventana_fin TIMESTAMPTZ
+	);
+2026-11-26 23:07:42.952 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: COMMENT ON TABLE gobierno.solicitudes_cambio IS
+	'Registro de solicitudes de cambio en la base comercial. Propietario: Comitâ€š de cambios. Custodio: DBA. Evidencia de POL-06.';
+2026-11-26 23:08:04.735 CST [8348] user= db= app= client= LOG:  empezando checkpoint: time
+2026-11-26 23:08:08.714 CST [8348] user= db= app= client= LOG:  checkpoint completo: escritos 36 búfers (0.2%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=3.844 s, sync=0.109 s, total=3.979 s; archivos sincronizados=35, más largo=0.011 s, promedio=0.004 s; distancia=164 kB, estimación=445 kB; lsn=0/20505A0, lsn de redo=0/2050548
+2026-11-26 23:08:36.009 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: INSERT INTO gobierno.solicitudes_cambio VALUES
+	(
+	    'CAM-2026-014',
+	    'Agregar columna canal_alta a clientes',
+	    'Gerencia Comercial',
+	    'Comitâ€š de cambios',
+	    'produccion',
+	    now() - interval '1 day',
+	    now() - interval '5 minutes',
+	    now() + interval '1 hour'
+	);
+2026-11-26 23:08:49.208 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: ALTER TABLE clientes ADD COLUMN canal_alta VARCHAR(20);
+2026-11-26 23:08:51.169 CST [24444] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  sentencia: COMMENT ON COLUMN clientes.canal_alta IS
+	'Canal por el que se registrÂ¢ el cliente. Cambio CAM-2026-014.';
+2026-11-26 23:13:04.720 CST [8348] user= db= app= client= LOG:  empezando checkpoint: time
+2026-11-26 23:13:05.755 CST [8348] user= db= app= client= LOG:  checkpoint completo: escritos 10 búfers (0.1%); 0 archivos WAL añadidos, 0 eliminados, 0 reciclados; write=0.990 s, sync=0.025 s, total=1.035 s; archivos sincronizados=9, más largo=0.004 s, promedio=0.003 s; distancia=31 kB, estimación=404 kB; lsn=0/20581C0, lsn de redo=0/2058168
+2026-11-26 23:26:54.809 CST [6324] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=49311
+2026-11-26 23:26:58.724 CST [25456] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=49312
+[REDACTED: INFORMACION DE CREDENCIALES]
+2026-11-26 23:26:58.740 CST [25456] user=postgres db=comercial app=[desconocido] client=127.0.0.1 LOG:  conexión autorizada: usuario=postgres base_de_datos=comercial nombre_de_aplicación=psql
+2026-11-26 23:26:58.754 CST [25456] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  desconexiÃ³n: duraciÃ³n de sesiÃ³n: 0:00:00.043 usuario=postgres base=comercial host=127.0.0.1 port=49312
+2026-11-26 23:27:47.786 CST [23132] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=50535
+2026-11-26 23:27:51.498 CST [1412] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=50536
+[REDACTED: INFORMACION DE CREDENCIALES]
+2026-11-26 23:27:51.514 CST [1412] user=postgres db=comercial app=[desconocido] client=127.0.0.1 LOG:  conexión autorizada: usuario=postgres base_de_datos=comercial nombre_de_aplicación=psql
+2026-11-26 23:27:51.544 CST [1412] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  desconexiÃ³n: duraciÃ³n de sesiÃ³n: 0:00:00.058 usuario=postgres base=comercial host=127.0.0.1 port=50536
+2026-11-26 23:29:10.749 CST [18800] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=50538
+2026-11-26 23:29:14.607 CST [22712] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=50539
+[REDACTED: INFORMACION DE CREDENCIALES]
+2026-11-26 23:29:14.624 CST [22712] user=postgres db=comercial app=[desconocido] client=127.0.0.1 LOG:  conexión autorizada: usuario=postgres base_de_datos=comercial nombre_de_aplicación=psql
+2026-11-26 23:29:14.635 CST [22712] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  desconexiÃ³n: duraciÃ³n de sesiÃ³n: 0:00:00.039 usuario=postgres base=comercial host=127.0.0.1 port=50539
+2026-11-26 23:30:18.806 CST [1084] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=53029
+2026-11-26 23:30:22.503 CST [23488] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=53030
+[REDACTED: INFORMACION DE CREDENCIALES]
+2026-11-26 23:30:22.519 CST [23488] user=postgres db=comercial app=[desconocido] client=127.0.0.1 LOG:  conexión autorizada: usuario=postgres base_de_datos=comercial nombre_de_aplicación=psql
+2026-11-26 23:30:22.527 CST [23488] user=postgres db=comercial app=psql client=127.0.0.1 LOG:  desconexiÃ³n: duraciÃ³n de sesiÃ³n: 0:00:00.036 usuario=postgres base=comercial host=127.0.0.1 port=53030
+2026-11-26 23:31:03.753 CST [15284] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=51055
+2026-11-26 23:31:07.416 CST [13788] user=[desconocido] db=[desconocido] app=[desconocido] client=127.0.0.1 LOG:  conexión recibida: host=127.0.0.1 port=51056
+[REDACTED: INFORMACION DE CREDENCIALES]
+2026-11-26 23:31:07.432 CST [13788] user=postgres db=comercial app=[desconocido] client=127.0.0.1 LOG:  conexión autorizada: usuario=postgres base_de_datos=comercial nombre_de_aplicación=psql
+

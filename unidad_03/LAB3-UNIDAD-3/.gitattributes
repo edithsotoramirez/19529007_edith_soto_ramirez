@@ -1,0 +1,3 @@
+*.log -text
+*.sha256 -text
+*.json -text
